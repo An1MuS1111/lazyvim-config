@@ -1,5 +1,7 @@
 return {
   "sphamba/smear-cursor.nvim",
+  -- Neovide animates the cursor itself; running both draws a second "shadow" cursor
+  cond = not vim.g.neovide,
   opts = {
     stiffness = 0.8,
     trailing_stiffness = 0.6,
